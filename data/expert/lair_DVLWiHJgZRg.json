@@ -1,0 +1,137 @@
+{
+ "source": "YouTube DVLWiHJgZRg 'Puzzle Pirates (ypp) Lair treasure haul tips' (public, real client, current lair art, 1080x1350 portrait); Treasure Haul shown 0-130 s, frames read in the browser with tools/expert_reader.js (seek-stepping every 0.1 s); nothing downloaded",
+ "geometry": {
+  "board_origin_video_px": [
+   192,
+   449
+  ],
+  "cell_px": 91.5,
+  "templates": "media-JAR vampire templates plus per-class means self-trained on confident cells of this video"
+ },
+ "method": "tools/expert_replay.py --max-chests 2: 1298 samples (about 40% fully readable) -> 69 stable states -> 68 transitions",
+ "report": {
+  "span_s": [
+   9.2,
+   128.4
+  ],
+  "moves": 76,
+  "moves_per_min": 38.3,
+  "coins_per_min_lb": 122.8,
+  "transitions_with_chest": 47,
+  "with_chest_no_progress_share": 0.574,
+  "with_chest_unrelated_clear_share": 0.17,
+  "chests_per_min": 4.03,
+  "idle_share": 0.461,
+  "chests_hauled": 8,
+  "chest_life_s": {
+   "n": 8,
+   "mean": 12.76,
+   "median": 9.0,
+   "min": 2.6,
+   "max": 34.3
+  },
+  "chest_moves": {
+   "n": 8,
+   "mean": 6.62,
+   "median": 4,
+   "min": 1,
+   "max": 15
+  },
+  "haul_to_next_spawn_s": {
+   "n": 5,
+   "mean": 2.46,
+   "median": 0.7,
+   "min": 0.3,
+   "max": 6.7
+  },
+  "spawn_cols": {
+   "2": 3,
+   "3": 3,
+   "4": 2,
+   "5": 1
+  }
+ },
+ "player_tips_paraphrased": [
+  "after a haul with many clears the next chest is usually ready at once: open the next 2x2 hole without waiting",
+  "a ready second chest spawns at the first available hole, so with a side chest, clear a square next to it to place the second chest in the other columns",
+  "click 4-5 idle swaps when a chest is about to spawn instantly; use white gems after a haul to pass time between spawns",
+  "prefer horizontal clears between vertical clears so the coins rise into the next clear by themselves; set up T-clears over a chest",
+  "a stuck chest: check whether the coins present or one gem free it before giving up; the lair has a restart button"
+ ],
+ "notes": "the player calls themself an average hauler; the title of SfTsyytIeN4 quotes a 9.4-chest lair average for a strong player. Two chests on the board seen once (86.7-88.1 s).",
+ "chest_boards_note": "single-move transitions with a chest on the board (no unclear cell, agreement >= 0.95): the board before the expert's move, its action (top cell index) and whether it reduced the chest work",
+ "chest_boards": [
+  {
+   "t": 38.7,
+   "board": "11003.2221302.110301##101330##0121210231113300231221332120133200",
+   "expert": 2,
+   "expert_progress": false
+  },
+  {
+   "t": 42.6,
+   "board": "11332.222301##110101##10132E020121330031112233031212322120032031",
+   "expert": 2,
+   "expert_progress": false
+  },
+  {
+   "t": 43.6,
+   "board": "11032.222331##110101##10132E020121330031112233031212322120032031",
+   "expert": 3,
+   "expert_progress": false
+  },
+  {
+   "t": 45.2,
+   "board": "11012.222101##11032E##101133020121220031121233031003322123122031",
+   "expert": 33,
+   "expert_progress": false
+  },
+  {
+   "t": 56.7,
+   "board": "132100222100E122113212330323.202203##030112##011301232R302231002",
+   "expert": 4,
+   "expert_progress": true
+  },
+  {
+   "t": 67.3,
+   "board": "200320R2121102.2030233.1212302.103211##230320##03213320202212112",
+   "expert": 11,
+   "expert_progress": false
+  },
+  {
+   "t": 79.2,
+   "board": "221302R213031##201200##12311220100200112323E10303203201200201301",
+   "expert": 18,
+   "expert_progress": false
+  },
+  {
+   "t": 81.1,
+   "board": "221302R213031##201100##12321220100200112323E10303203201200201301",
+   "expert": 10,
+   "expert_progress": false
+  },
+  {
+   "t": 83.9,
+   "board": "221302R213131##201312##123200201002E20323203101032201302002320R1",
+   "expert": 1,
+   "expert_progress": false
+  },
+  {
+   "t": 86.7,
+   "board": "232302R202131##223312##100200201320E20323223101000201302030320R1",
+   "expert": 11,
+   "expert_progress": false
+  },
+  {
+   "t": 100.4,
+   "board": "02.3220220.0101102.3301130##320203##1320233021010113210300320323",
+   "expert": 21,
+   "expert_progress": false
+  },
+  {
+   "t": 102.9,
+   "board": "02.3300220.0221102##101130##120203302120231321010132030300320223",
+   "expert": 28,
+   "expert_progress": false
+  }
+ ]
+}

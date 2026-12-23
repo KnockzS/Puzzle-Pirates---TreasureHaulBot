@@ -1,0 +1,47 @@
+{
+ "source": "Session logs of two supervised live Vampire lair tests with v0.2.0 (real client); account and window details removed",
+ "note": "Distinct boards the bot decided on, before its click. Execution failed on these (the game's cursor targeted the pair one row above the click point, or stayed on the previous pair); the boards also serve as solver fixtures. Board rows top to bottom; digits are coin colours, # chest, . empty, R/E gems. live_after: the board after the click (moves only); agree: model agreement with it.",
+ "boards": [
+  {
+   "run": "lair test 1",
+   "event": "no_change",
+   "n": null,
+   "board": "13303011\n30011331\n21123113\n31132013\n12033001\n20221101\n13323033\n13030232",
+   "v020_action": 12
+  },
+  {
+   "run": "lair test 2",
+   "event": "move",
+   "n": 1,
+   "board": "13301101\n30013303\n21131133\n311200E1\n12022021\n20231132\n13323301\n13001102",
+   "v020_action": 0,
+   "live_after": "22031101\n30023303\n13221133\n21##10E1\n13##3121\n12231332\n22101101\n30322302",
+   "agree": 0.917
+  },
+  {
+   "run": "lair test 2",
+   "event": "move",
+   "n": 2,
+   "board": "22031101\n30023303\n13221133\n21##10E1\n13##3121\n12231332\n22101101\n30322302",
+   "v020_action": 13,
+   "live_after": "22031301\n30023?03\n13221133\n21##10E1\n13##3121\n12231332\n22101101\n30322302",
+   "agree": 0.62
+  },
+  {
+   "run": "lair test 2",
+   "event": "move",
+   "n": 3,
+   "board": "22031301\n30023?03\n13221133\n21##10E1\n13##3121\n12231332\n22101101\n30322302",
+   "v020_action": 36,
+   "live_after": "22031301\n30023103\n13221133\n21##20E1\n13##3121\n12203102\n22121301\n30320332",
+   "agree": 1.0
+  },
+  {
+   "run": "lair test 2",
+   "event": "no_change",
+   "n": null,
+   "board": "22031301\n30023103\n13221133\n21##20E1\n13##3121\n12203102\n22121301\n30320332",
+   "v020_action": 20
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# Runtime dependencies (the versions the 0.5.0 release was tested and built with; Python 3.12, Windows 10/11).
+numpy==2.5.5
+Pillow==13.0.0
+mss==10.2.0

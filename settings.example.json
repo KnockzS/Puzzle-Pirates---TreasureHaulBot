@@ -1,0 +1,9 @@
+{
+ "performance": "Maximum",
+ "evidence": "anomaly",
+ "hotkey_stop": "ctrl+alt+x",
+ "sounds": true,
+ "window": "",
+ "game_dir": "",
+ "advanced": false
+}

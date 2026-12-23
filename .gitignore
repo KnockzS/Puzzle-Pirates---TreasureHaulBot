@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Build output
+build/
+dist/
+
+# Local game files (a developer's own copy of the media JAR; never commit game media)
+assets/game_sprites/
+
+# Player data: settings, session logs and screen captures can identify the player
+settings.json
+runs/
+captures/
+recordings/
+selftest.json
+*.log
+.write_test

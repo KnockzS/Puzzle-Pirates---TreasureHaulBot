@@ -1,0 +1,439 @@
+{
+ "source": "YouTube SfTsyytIeN4 'some lair TH (9.4 avg, before restart)' (public, real client, current lair art, 1920x1080); 0-767 s read in the browser with tools/expert_reader.js (seek-stepping every 0.1 s); nothing downloaded",
+ "geometry": {
+  "board_origin_video_px": [
+   319.5,
+   333.5
+  ],
+  "cell_px": 81.0,
+  "templates": "media-JAR vampire templates plus per-class means self-trained on DVLWiHJgZRg"
+ },
+ "method": "tools/expert_replay.py --max-chests 2: 7652 samples -> 354 stable states -> 353 transitions; rounds split where transitions are more than 15 s apart",
+ "rounds": [
+  {
+   "t": [
+    19.7,
+    141.5
+   ],
+   "hauls_seen": 10,
+   "moves_seen": 76,
+   "two_chest_states": 17
+  },
+  {
+   "t": [
+    142.0,
+    278.2
+   ],
+   "hauls_seen": 11,
+   "moves_seen": 97,
+   "two_chest_states": 11
+  },
+  {
+   "t": [
+    278.8,
+    453.0
+   ],
+   "hauls_seen": 10,
+   "moves_seen": 92,
+   "two_chest_states": 5
+  },
+  {
+   "t": [
+    453.3,
+    590.8
+   ],
+   "hauls_seen": 11,
+   "moves_seen": 89,
+   "two_chest_states": 10
+  },
+  {
+   "t": [
+    591.4,
+    706.9
+   ],
+   "hauls_seen": 6,
+   "moves_seen": 75,
+   "two_chest_states": 8
+  }
+ ],
+ "summary": "mean 9.6 hauls per round (the title says a 9.4 average), 75-97 moves per round (lower bound: some moves fall in unreadable frames), so about 8.5 moves per chest; two chests on the board in ~15% of states",
+ "report": {
+  "with_chest_no_progress_share": 0.534,
+  "with_chest_unrelated_clear_share": 0.214,
+  "idle_share": 0.385,
+  "chests_hauled": 51,
+  "chest_life_s": {
+   "n": 51,
+   "mean": 11.4,
+   "median": 9.5,
+   "min": 0.5,
+   "max": 44.6
+  },
+  "chest_moves": {
+   "n": 51,
+   "mean": 6.82,
+   "median": 5,
+   "min": 1,
+   "max": 25
+  },
+  "haul_to_next_spawn_s": {
+   "n": 38,
+   "mean": 3.93,
+   "median": 1.8,
+   "min": 0.1,
+   "max": 62.2
+  },
+  "spawn_cols": {
+   "1": 5,
+   "2": 20,
+   "3": 14,
+   "4": 12,
+   "5": 3
+  }
+ },
+ "chest_boards_note": "single-move transitions with a chest on the board (no unclear cell, agreement >= 0.95): the board before the expert's move, its action (top cell index) and whether it reduced the chest work",
+ "chest_boards": [
+  {
+   "t": 26.1,
+   "board": "20212.202113##130311##20113303120011##323200##2012112120133221E1",
+   "expert": 30,
+   "expert_progress": false
+  },
+  {
+   "t": 42.3,
+   "board": "201101220233201311##113300##0301323.0211123##030131##12331303130",
+   "expert": 9,
+   "expert_progress": false
+  },
+  {
+   "t": 43.4,
+   "board": "2033012202##201310##1133023.0301323.0211131##030113##12331003130",
+   "expert": 24,
+   "expert_progress": false
+  },
+  {
+   "t": 46.1,
+   "board": "2033012200##201313##1133300.0301023.0211131##030331##12321033130",
+   "expert": 4,
+   "expert_progress": false
+  },
+  {
+   "t": 79.8,
+   "board": "002332000221303010.121220##0E1221##302030E301330121223203003R101",
+   "expert": 20,
+   "expert_progress": true
+  },
+  {
+   "t": 87.8,
+   "board": "00.331203##0R1321##022031213201023010021021321300201312023123313",
+   "expert": 13,
+   "expert_progress": false
+  },
+  {
+   "t": 91.1,
+   "board": "00.0R1203##022321##32003121100102303212102113230020231202313R213",
+   "expert": 11,
+   "expert_progress": false
+  },
+  {
+   "t": 91.8,
+   "board": "00.0R1203##322321##02003121100102303212102113230020231202313R213",
+   "expert": 30,
+   "expert_progress": false
+  },
+  {
+   "t": 149.9,
+   "board": "02130022102021331001130302132212122013002031033231##312123##3303",
+   "expert": 35,
+   "expert_progress": false
+  },
+  {
+   "t": 156.6,
+   "board": "023321221023220312##031200##310022032322032033011103101302313122",
+   "expert": 13,
+   "expert_progress": false
+  },
+  {
+   "t": 176.1,
+   "board": "102231031301101221221201003.031323##020203##R3211131322123103203",
+   "expert": 10,
+   "expert_progress": false
+  },
+  {
+   "t": 184.3,
+   "board": "202210030122020221.1101122##030301##210123313021330033E321102312",
+   "expert": 29,
+   "expert_progress": false
+  },
+  {
+   "t": 199.3,
+   "board": "02322.222003##110120##01201131331##32E320##200233321033230312103",
+   "expert": 0,
+   "expert_progress": true
+  },
+  {
+   "t": 206.5,
+   "board": "00.021222##30E111##22131122130223220E302310232230##2R1302##31303",
+   "expert": 19,
+   "expert_progress": true
+  },
+  {
+   "t": 208.2,
+   "board": "00.021222##30E111##12131110030223##2E3023##332230303R13021211303",
+   "expert": 22,
+   "expert_progress": false
+  },
+  {
+   "t": 215.5,
+   "board": "01.3R1212##010111##11202133103203020011221102121011##310202##101",
+   "expert": 11,
+   "expert_progress": false
+  },
+  {
+   "t": 232.9,
+   "board": "20.0100220##032012##32101130310300230330020212232312012103130030",
+   "expert": 25,
+   "expert_progress": false
+  },
+  {
+   "t": 235.6,
+   "board": "20.0100220##032012##32101012110301030330030302232320312101032030",
+   "expert": 37,
+   "expert_progress": false
+  },
+  {
+   "t": 256.6,
+   "board": "20221033031233200##300212##1120111203123323213100121012223121020",
+   "expert": 4,
+   "expert_progress": false
+  },
+  {
+   "t": 290.0,
+   "board": "202.1211122##323321##2011101021311201320001100220213323111232233",
+   "expert": 13,
+   "expert_progress": false
+  },
+  {
+   "t": 313.2,
+   "board": "10312.333E03##R10R21##30E0011033231001123202130310E3230210123032",
+   "expert": 2,
+   "expert_progress": false
+  },
+  {
+   "t": 314.0,
+   "board": "10212.333E33##R10R01##30E0011033231001123202130310E3230210123032",
+   "expert": 3,
+   "expert_progress": false
+  },
+  {
+   "t": 323.0,
+   "board": "E00311032RER##103013##3213E13313101331323312120122300103R0220133",
+   "expert": 6,
+   "expert_progress": true
+  },
+  {
+   "t": 334.6,
+   "board": "0323010202312E0221332123231003221221211331002100100##322132##102",
+   "expert": 34,
+   "expert_progress": false
+  },
+  {
+   "t": 343.9,
+   "board": "02.2210223.0312210##331332##2103230321201301R3021133113200230321",
+   "expert": 45,
+   "expert_progress": false
+  },
+  {
+   "t": 344.7,
+   "board": "02.2210223.0012210##331332##2103230321201301R3021133113200230321",
+   "expert": 21,
+   "expert_progress": false
+  },
+  {
+   "t": 345.7,
+   "board": "02.2230223.0012210##331332##2103230323201301R1021133133200230321",
+   "expert": 15,
+   "expert_progress": false
+  },
+  {
+   "t": 347.0,
+   "board": "02.2230223.0012310##331232##2303230321201301R1021133133200230321",
+   "expert": 5,
+   "expert_progress": false
+  },
+  {
+   "t": 355.9,
+   "board": "0203312223012213102320023230R213232031121221103200##331102##2110",
+   "expert": 17,
+   "expert_progress": true
+  },
+  {
+   "t": 361.0,
+   "board": "020031222301221330.0021323##003212##3312021331010321033131301323",
+   "expert": 11,
+   "expert_progress": false
+  },
+  {
+   "t": 363.2,
+   "board": "0200312223.1221330##021323##313212110012022013010331312131131203",
+   "expert": 34,
+   "expert_progress": false
+  },
+  {
+   "t": 364.1,
+   "board": "0200312223.1221330##021323##313212213012021003010331312131131203",
+   "expert": 12,
+   "expert_progress": false
+  },
+  {
+   "t": 386.0,
+   "board": "30.1123212.0323322##312113##010211023013003001100313320231123010",
+   "expert": 13,
+   "expert_progress": false
+  },
+  {
+   "t": 462.0,
+   "board": "1300221121311.113220##201221##3110123101213132030031213021031103",
+   "expert": 26,
+   "expert_progress": false
+  },
+  {
+   "t": 471.3,
+   "board": "130032113232212011323R31102.010123##023300##10302001310332202313",
+   "expert": 18,
+   "expert_progress": false
+  },
+  {
+   "t": 477.3,
+   "board": "2200312030##033103##1200302133131120211300300230230R002230112001",
+   "expert": 27,
+   "expert_progress": false
+  },
+  {
+   "t": 494.1,
+   "board": "302122R0003##103233##3023013131231303203021311231002020010013120",
+   "expert": 42,
+   "expert_progress": false
+  },
+  {
+   "t": 494.9,
+   "board": "302122R0003##103233##3023013131231303203020301231012120010013120",
+   "expert": 35,
+   "expert_progress": false
+  },
+  {
+   "t": 495.7,
+   "board": "302122R0003##103233##30230131312311212030201312310R0220010312120",
+   "expert": 44,
+   "expert_progress": false
+  },
+  {
+   "t": 497.6,
+   "board": "302122R0003##103233##30230131312311032030201212310R2230010320020",
+   "expert": 25,
+   "expert_progress": false
+  },
+  {
+   "t": 518.6,
+   "board": "23030313303113030031##101300##111032R3033233011200##20101E##1320",
+   "expert": 27,
+   "expert_progress": false
+  },
+  {
+   "t": 523.7,
+   "board": "2001030330.1##0302####1010##R31101030123232020320303033022122300",
+   "expert": 38,
+   "expert_progress": false
+  },
+  {
+   "t": 534.9,
+   "board": "30.1131322##330110##013023001132031E2302020302003012322302330330",
+   "expert": 13,
+   "expert_progress": false
+  },
+  {
+   "t": 613.2,
+   "board": "220.1011030##001322##33201031301202022100112120132323012030103E1",
+   "expert": 13,
+   "expert_progress": false
+  },
+  {
+   "t": 613.6,
+   "board": "220.1011030##301322##03201031301202022100112120132323012030103E1",
+   "expert": 45,
+   "expert_progress": false
+  },
+  {
+   "t": 626.8,
+   "board": "030322E2311##021220##03012230300002101320R0020011033032212300323",
+   "expert": 2,
+   "expert_progress": false
+  },
+  {
+   "t": 629.6,
+   "board": "031322E2312##021101##030022303000R010132102020011203032233131323",
+   "expert": 42,
+   "expert_progress": false
+  },
+  {
+   "t": 640.5,
+   "board": "0121313030233.321R300##113R20##222102323121220222102100103113110",
+   "expert": 10,
+   "expert_progress": false
+  },
+  {
+   "t": 644.8,
+   "board": "113031300R200##113121##222303323120220222331200101##E11022##3110",
+   "expert": 10,
+   "expert_progress": false
+  },
+  {
+   "t": 645.9,
+   "board": "0R30313013201##122320##2120033232332202201.1200122##E11013##3110",
+   "expert": 18,
+   "expert_progress": false
+  },
+  {
+   "t": 647.3,
+   "board": "0R32313013221##122313##2123.232323##202201##E0012230311013320110",
+   "expert": 2,
+   "expert_progress": true
+  },
+  {
+   "t": 653.2,
+   "board": "13.1132123##312211##20032330E00102323233211202331031201111023003",
+   "expert": 51,
+   "expert_progress": false
+  },
+  {
+   "t": 654.4,
+   "board": "13.1132123##312211##20032330E00102313233211302331032201111033003",
+   "expert": 35,
+   "expert_progress": false
+  },
+  {
+   "t": 659.9,
+   "board": "133033212303020211##203323##201102203311213112231101223212322123",
+   "expert": 3,
+   "expert_progress": true
+  },
+  {
+   "t": 676.4,
+   "board": "1320.0012132##121302##312213213201011010211301231221202113232011",
+   "expert": 23,
+   "expert_progress": false
+  },
+  {
+   "t": 703.5,
+   "board": "13103131230##223313##011221210020210310030310230R213110201132013",
+   "expert": 45,
+   "expert_progress": false
+  },
+  {
+   "t": 705.8,
+   "board": "13103231230##023313##002221211000210313030311312R213220301130232",
+   "expert": 30,
+   "expert_progress": false
+  }
+ ]
+}

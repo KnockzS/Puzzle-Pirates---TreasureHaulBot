@@ -1,0 +1,185 @@
+{
+ "source": "YouTube ucqDOO69Jx4 'Vampirate Lair Treasure Haul Thought process breakdown' (public), 1080p, frames classified in the browser by piece colour; nothing downloaded",
+ "geometry": {
+  "client_scale": 1.8,
+  "panel_origin_video_px": [
+   240.5,
+   0.3
+  ],
+  "board_origin_panel": [
+   44,
+   185
+  ]
+ },
+ "legend": "0-3 coins (0 blue skull, 1 orange flame, 2 silver, 3 copper), R ruby, E diamond, # chest, . empty, ? unclear (animation or chest edge)",
+ "frames": [
+  {
+   "t": 78.0,
+   "board": [
+    "33133032",
+    "11001302",
+    "21002110",
+    "33121202",
+    "02E20120",
+    "01030202",
+    "30033013",
+    "30220332"
+   ],
+   "note": "stable 78.0-80.18 s, no chest"
+  },
+  {
+   "t": 80.64,
+   "board": [
+    "33133?32",
+    "11003302",
+    "210021?0",
+    "33122222",
+    "02E33000",
+    "01030312",
+    "3002##33",
+    "302.##.2"
+   ],
+   "note": "chest entered at rows 6-7 cols 4-5, cascade running"
+  },
+  {
+   "t": 81.663,
+   "board": [
+    "33133032",
+    "11000302",
+    "21121100",
+    "33E3?#12",
+    "0202##33",
+    "0100##12",
+    "3020033R",
+    "30223302"
+   ],
+   "note": "chest at rows 4-5 after the spawning move's cascade"
+  },
+  {
+   "t": 82.719,
+   "board": [
+    "33133032",
+    "21E20302",
+    "33031100",
+    "020?##12",
+    "0120##33",
+    "20200312",
+    "10322R1R",
+    "23231122"
+   ],
+   "note": "after expert move 2: chest rows 3-4"
+  },
+  {
+   "t": 83.775,
+   "board": [
+    "33?23112",
+    "21E3##?2",
+    "3302##30",
+    "022?2312",
+    "01221R13",
+    "20331122",
+    "1031323R",
+    "23211E02"
+   ],
+   "note": "after expert move 3: chest rows 1-2"
+  }
+ ],
+ "expert_moves": [
+  {
+   "t": 80.21,
+   "pair_top": [
+    2,
+    4
+   ],
+   "effect": "swap 2/1 -> row 2 cols 4-6 '111' and row 3 cols 3-5 '222': stacked triples clear a 2x2 in cols 4-5 -> chest spawns"
+  },
+  {
+   "t": 81.73,
+   "effect": "chest 4-5 -> 3-4 (cascade until ~82.7 s)"
+  },
+  {
+   "t": 83.08,
+   "effect": "chest 3-4 -> 1-2"
+  },
+  {
+   "t": 83.85,
+   "effect": "chest reaches row 0, hauled ~84.0 s"
+  }
+ ],
+ "timing_s": {
+  "swap_animation": 0.17,
+  "wave_interval": [
+   0.2,
+   0.27
+  ],
+  "spawn_to_entry": 0.3,
+  "haul_animation": 0.2,
+  "cascade_after_move": [
+   1.0,
+   1.4
+  ],
+  "expert_move_intervals": [
+   1.5,
+   1.35,
+   0.77
+  ]
+ },
+ "summary": "4 expert moves from spawn to haul (3.8 s). The spawning move's own cascade lifted the chest 2 rows. Second event (116-119 s): the last piece over a one-sided chest is cleared by one outer-side setup swap that makes a row-0 run with the two columns outside the chest.",
+ "events": [
+  {
+   "name": "one-sided last piece, outer window",
+   "frames": [
+    {
+     "t": 116.224,
+     "board": [
+      "23#21232",
+      "0121303R",
+      "20131102",
+      "13312300",
+      "20##2031",
+      "31##3011",
+      "00003310",
+      "32302303"
+     ],
+     "note": "chest at rows 4-5 cols 2-3 shortly after entry (row 0 col 2 '#' is a mis-read dark piece)"
+    },
+    {
+     "t": 117.94,
+     "board": [
+      "23.21232",
+      "23##203R",
+      "10##2302",
+      "21303031",
+      "32013311",
+      "30112010",
+      "03122303",
+      "EE2001E0"
+     ],
+     "note": "chest rows 1-2; col 2 empty above it, col 3 holds one '2': one-sided"
+    },
+    {
+     "t": 118.237,
+     "board": [
+      "23.22232",
+      "23##103R",
+      "10##2302",
+      "21303031",
+      "32013311",
+      "30112010",
+      "03122303",
+      "EE2001E0"
+     ],
+     "note": "after the expert swap (0,4)/(1,4): row 0 cols 3-5 '222'"
+    }
+   ],
+   "expert_move": {
+    "pair_top": [
+     0,
+     4
+    ],
+    "board_index": 1
+   },
+   "result": "run clears, chest rises and is hauled by 118.96 s; chest life about 3 s from first sight"
+  }
+ ]
+}
